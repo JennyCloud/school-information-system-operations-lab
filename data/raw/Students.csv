@@ -1,0 +1,31 @@
+RecordKey,StudentID,FirstName,LastName,Grade,ClassID,EnrollmentStatus,EnrollmentDate,ParentName,ParentPhone,ParentEmail
+STU-001,S1001,Olivia,Chen,5,C05A,Active,2026-09-03,Mei Chen,604-555-0101,mei.chen@example.edu
+STU-002,S1002,Liam,Wong,5,C05A,Active,2026-09-03,David Wong,604-555-0102,david.wong@example.edu
+STU-003,S1003,Emma,Patel,5,C05B,Active,2026-09-04,Priya Patel,604-555-0103,priya.patel@example.edu
+STU-004,S1004,Noah,Smith,5,C05B,Active,2026-09-04,Alex Smith,604-555-0104,alex.smith@example.edu
+STU-005,S1005,Ava,Li,4,C04A,Active,2026-09-03,Grace Li,604-555-0105,grace.li@example.edu
+STU-006,S1006,Ethan,Brown,4,C04A,Active,2026-09-03,Jordan Brown,,jordan.brown@example.edu
+STU-007,S1007,Mia,Wilson,6,C06A,Active,2026-09-03,Taylor Wilson,604-555-0107,taylor.wilson@example.edu
+STU-008,S1008,Lucas,Martin,5,C05A,Active,2026-09-05,Sam Martin,604-555-0108,sam.martin@example.edu
+STU-009,S1009,Sophia,Garcia,5,C05B,Active,2026-09-05,Elena Garcia,604-555-0109,
+STU-010,S1010,James,Thompson,6,C06A,Active,2026-09-03,Casey Thompson,604-555-0110,casey.thompson@example.edu
+STU-011,S1011,Isabella,Lee,4,C04B,Active,2026-09-04,Kevin Lee,604-555-0111,kevin.lee@example.edu
+STU-012,S1012,Benjamin,Clark,5,C05A,Pending,2026-09-08,Jamie Clark,604-555-0112,jamie.clark@example.edu
+STU-013,S1013,Amelia,Walker,5,C05B,Active,2026-09-06,Morgan Walker,604-555-0113,morgan.walker@example.edu
+STU-014,S1014,Henry,Hall,6,C06B,Active,2026-09-04,Riley Hall,604-555-0114,riley.hall@example.edu
+STU-015,S1015,Charlotte,Young,4,C04B,Inactive,2026-09-03,Robin Young,604-555-0115,robin.young@example.edu
+STU-016,S1016,Alexander,Allen,5,C05A,Active,2026-09-07,Chris Allen,604-555-0116,chris.allen@example.edu
+STU-017,S1017,Evelyn,King,6,C06B,Active,2026-09-05,Pat King,604-555-0117,pat.king@example.edu
+STU-018,S1018,Daniel,Wright,5,C05B,Active,2026-09-05,Lee Wright,604-555-0118,lee.wright@example.edu
+STU-019,S1014,Harper,Scott,5,C05A,Active,2026-09-09,Drew Scott,604-555-0119,drew.scott@example.edu
+STU-020,S1020,Michael,Green,4,C04A,Active,2026-09-06,Quinn Green,604-555-0120,quinn.green@example.edu
+STU-021,S1021,Abigail,Baker,5,C05B,Active,2026-09-08,Casey Baker,604-555-0121,
+STU-022,S1022,Jack,Adams,5,C05A,Pending,2026-09-10,Jordan Adams,604-555-0122,jordan.adams@example.edu
+STU-023,S1023,Ella,Nelson,6,C06A,Active,2026-09-07,Alex Nelson,604-555-0123,alex.nelson@example.edu
+STU-024,S1024,Logan,Carter,4,C04B,Active,2026-09-07,Sam Carter,604-555-0124,sam.carter@example.edu
+STU-025,S1025,Grace,Mitchell,5,C05A,Active,2026-09-11,,604-555-0125,
+STU-026,S1026,Matthew,Perez,6,C06B,Active,2026-09-09,Jamie Perez,604-555-0126,jamie.perez@example.edu
+STU-027,S1027,Chloe,Roberts,5,C05B,Active,2026-09-10,Riley Roberts,604-555-0127,riley.roberts@example.edu
+STU-028,S1028,Wyatt,Turner,4,C04A,Active,2026-09-08,Pat Turner,604-555-0128,pat.turner@example.edu
+STU-029,S1029,Lily,Phillips,6,C06A,Active,2026-09-10,Morgan Phillips,604-555-0129,morgan.phillips@example.edu
+STU-030,S1030,Leo,Campbell,5,C05A,Active,2026-09-12,Chris Campbell,604-555-0130,chris.campbell@example.edu
