@@ -2,7 +2,7 @@
 
 A hands-on Microsoft Access practice project focused on school-style data operations: student records, class assignments, attendance, data quality checks, and reporting.
 
-> **Portfolio disclosure:** This is an independent learning project created for skills practice. It is not affiliated with Burnaby School District or any school district, and it is not a production student information system. All names, IDs, phone numbers, email addresses, and records in the sample dataset are fictional.
+> **Portfolio disclosure:** This is an independent learning project created for skills practice. It is not affiliated with any school district, and it is not a production student information system. All names, IDs, phone numbers, email addresses, and records in the sample dataset are fictional.
 
 ## Project goals
 
