@@ -72,7 +72,7 @@ school-information-system-operations-lab/
 │   └── raw/              # Fictional source CSVs
 ├── docs/                 # Setup, data dictionary, assessment and QA rules
 ├── evidence/
-│   └── screenshots/      # Add your own redacted practice screenshots
+│   └── screenshots/      # My redacted practice screenshots
 ├── .gitignore
 └── README.md
 ```
