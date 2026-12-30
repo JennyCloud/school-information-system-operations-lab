@@ -83,16 +83,15 @@ school-information-system-operations-lab/
 2. Follow [`docs/access-setup.md`](docs/access-setup.md) to import the CSV files and configure keys.
 3. Review the [`docs/data-dictionary.md`](docs/data-dictionary.md).
 4. Attempt the exercises in [`docs/practical-assessment.md`](docs/practical-assessment.md) before looking at the query examples.
-5. Use [`access/queries/`](access/queries/) to compare your query design after attempting each task.
-6. Record what you learned in [`docs/learning-log-template.md`](docs/learning-log-template.md).
+5. Use [`access/queries/`](access/queries/) to compare my query design after attempting each task.
+6. Record what I learned in [`docs/learning-log-template.md`](docs/learning-log-template.md).
 
 ## Data protection and safe handling
 
 - Use only the fictional sample data in this repository.
 - Do not upload real student, parent, colleague, or employer information.
-- Do not commit your local `.accdb` / `.laccdb` database file. The database is generated locally from the CSVs.
+- Do not commit local `.accdb` / `.laccdb` database file. The database is generated locally from the CSVs.
 - Before publishing screenshots, verify that they contain only fictional sample records and no personal account details.
-- Do not describe this project as professional SIS administration or production school-system experience. Describe it as a self-directed Access practice project.
 
 ## Tools
 
